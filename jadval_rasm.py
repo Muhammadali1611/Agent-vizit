@@ -5,18 +5,17 @@ import os
 from PIL import Image, ImageDraw, ImageFont
 
 KUNLAR = ["Dushanba", "Seshanba", "Chorshanba", "Payshanba", "Juma", "Shanba", "Yakshanba"]
-AGENTLAR = ["Abduqodir aka", "Ibrohimjon aka", "Abdumalik aka", "Atxamjon aka", "Abbos aka", "Davronjon aka", "Abdulloh aka"]
+AGENTLAR = ["Abduqodir aka", "Ibrohimjon aka", "Atxamjon aka", "Abbos aka", "Davronjon aka", "Abdulloh aka"]
 
 # Guruhlar: har bir guruhga alohida rasm + matn yuboriladi
 GURUHLAR = [
-    ("SUXOY", ["Abduqodir aka", "Abdumalik aka"]),
+    ("SUXOY", ["Abduqodir aka"]),
     ("PENO PLAST", ["Ibrohimjon aka", "Atxamjon aka", "Abbos aka", "Davronjon aka", "Abdulloh aka"]),
 ]
 
 REGION = {
- "Abduqodir aka": {"Dushanba":"Dang'ara, Oqjar, G'urumsaroy","Seshanba":"Pop, To'raqo'rg'on, Jomashuy","Chorshanba":"Tojikiston","Payshanba":"Uchko'prik, Buvayda, Sariqo'rg'on","Shanba":"Goriski, Beshariq, Yaypan","Yakshanba":"Shahar"},
+ "Abduqodir aka": {"Dushanba":"Bog'dod, Rishton, Yangiqo'rg'on","Seshanba":"Pop, To'raqo'rg'on, G'urumsaroy, Jomashuy","Chorshanba":"Dang'ara, Oqjar, Qo'qon (shahar) (15 kunda 1 marta So'x)","Payshanba":"Buvayda, Uchko'prik, Bachqir, Sariqo'rg'on (15 kunda 1 marta Tojikiston)","Shanba":"Beshariq, Yaypan, Goriski, Rapqon","Yakshanba":"Oltiariq, Yozyovon, Marg'ilon"},
  "Ibrohimjon aka": {"Dushanba":"Ofisda (majlis)","Seshanba":"Rapqon, Goriski, Beshariq, Yaypan","Chorshanba":"Buvayda, Bachqir, Yangiqo'rg'on, Uchko'prik","Payshanba":"Rishton, Bog'dod","Shanba":"Ofisda","Yakshanba":"Marg'ilon, Oltiariq, Chimyon"},
- "Abdumalik aka": {"Dushanba":"Bog'dod, Rishton","Seshanba":"Buvayda, Yangiqo'rg'on, Bachqir","Chorshanba":"So'x","Payshanba":"Oltiariq, Chimyon, Vodil","Shanba":"Marg'ilon, Yozyovon","Yakshanba":"Rapqon, Yaypan"},
  "Atxamjon aka": {"Dushanba":"Bog'dod, Rishton, Oltiariq","Seshanba":"Marg'ilon, Chimyon, Quva","Chorshanba":"Yaypan, Beshariq, Goriski, Rapqon","Payshanba":"Andijon","Shanba":"Dang'ara, G'urumsaroy, Pop, Chust, To'raqo'rg'on, Namangan","Yakshanba":"Uchko'prik, Buvayda, Bachqir, Yangiqo'rg'on"},
  "Abbos aka": {"Dushanba":"Dang'ara, G'urumsaroy","Seshanba":"Pop, Chust, To'raqo'rg'on, Jomashuy","Chorshanba":"Buvayda, Bachqir","Payshanba":"Uchko'prik, Yangiqo'rg'on","Shanba":"Beshariq, Goriski","Yakshanba":"Rapqon, Yaypan"},
  "Davronjon aka": {"Dushanba":"Paxtaobod, Izboskan, Poytug', Shahrixon","Seshanba":"Rishton (0,5)","Chorshanba":"Quva, Toshloq","Payshanba":"Oltiariq","Shanba":"Rishton (0,5), Chimyon","Yakshanba":"Shahar"},
